@@ -1,0 +1,9 @@
+time,event_id,severity,reason,mitre,user,detail
+2026-11-09 03:28:44.000,1,HIGH,Double file extension (disguised file),T1036.007,ZAHRA-ali\zahra,"""firefox.exe"" ""C:\Users\zahra\Downloads\Invoice_8841.pdf.html"""
+2026-11-09 03:28:44.000,1,MEDIUM,Browser opened a downloaded HTML file,T1027.006,ZAHRA-ali\zahra,"""firefox.exe"" ""C:\Users\zahra\Downloads\Invoice_8841.pdf.html"""
+2026-11-09 03:29:19.000,1,HIGH,Password cracking activity,T1110.002,ZAHRA-ali\zahra,"""python.exe"" cracker.py enc.zip rockyou.txt"
+2026-11-09 03:29:19.050,11,MEDIUM,400 writes to C:\Users\zahra\Downloads\enc.zip in one minute (possible cracking or brute force),T1110,ZAHRA-ali\zahra,TargetFilename=C:\Users\zahra\Downloads\enc.zip
+2026-11-09 03:29:44.000,3,HIGH,python.exe connected to 203.0.113.77:4444 (attacker port),T1571 / T1095,ZAHRA-ali\zahra,"""python.exe"" cracker.py enc.zip rockyou.txt"
+2026-11-09 03:29:44.000,3,MEDIUM,python.exe made a network connection to 203.0.113.77:4444,T1071,ZAHRA-ali\zahra,"""python.exe"" cracker.py enc.zip rockyou.txt"
+2026-11-09 03:29:46.000,11,MEDIUM,Executable created in a user folder: C:\Users\zahra\Downloads\extracted_payload.exe,T1204.002,ZAHRA-ali\zahra,TargetFilename=C:\Users\zahra\Downloads\extracted_payload.exe
+2026-11-09 03:29:47.000,1,MEDIUM,Program running from a user folder,T1204 / T1036,ZAHRA-ali\zahra,"""extracted_payload.exe"""
